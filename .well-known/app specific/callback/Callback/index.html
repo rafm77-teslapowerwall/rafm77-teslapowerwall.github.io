@@ -1,7 +1,0 @@
-<!doctype html><html><head><meta charset="utf-8"><title>Tesla sign-in code</title></head>
-<body style="font-family:sans-serif;max-width:600px;margin:40px auto">
-<h2>Copy this code and send it to Power Wall Supervisor</h2>
-<textarea id="c" rows="6" style="width:100%" readonly></textarea>
-<p id="e" style="color:#b00"></p>
-<script>var p=new URLSearchParams(location.search);document.getElementById('c').value=p.get('code')||'(no code found)';if(p.get('error'))document.getElementById('e').textContent='Error: '+p.get('error')+' '+(p.get('error_description')||'');</script>
-</body></html>
